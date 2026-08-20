@@ -1,0 +1,6 @@
+{
+  "name": "FarmGuard",
+  "description": "Cameroon Farmers Marketplace & AI Crop Doctor platform enabling farmers and buyers to trade produce and buy requests, diagnose plant diseases with registered Cameroon chemicals, and locate nearest Maison du Paysan agro stores.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

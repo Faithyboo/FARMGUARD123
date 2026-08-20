@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@layer base {
+  button, a, input, select, textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 3px solid #10b981;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Mobile-first reading scale: farming workflows are commonly used outdoors and on small screens. */
+@media (max-width: 640px) {
+  html {
+    font-size: 17px;
+  }
+
+  .text-\[9px\] {
+    font-size: 0.6875rem;
+    line-height: 1rem;
+  }
+
+  .text-\[10px\] {
+    font-size: 0.75rem;
+    line-height: 1.05rem;
+  }
+
+  .text-\[11px\] {
+    font-size: 0.8125rem;
+    line-height: 1.15rem;
+  }
+
+  .text-xs {
+    font-size: 0.875rem;
+    line-height: 1.3rem;
+  }
+
+  .text-sm {
+    font-size: 0.975rem;
+    line-height: 1.45rem;
+  }
+
+  input, select, textarea {
+    font-size: 1rem !important;
+  }
+}
